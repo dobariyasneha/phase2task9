@@ -1,0 +1,1 @@
+A dictionary in Python stores data as key and value pairs. It is written with curly brackets.

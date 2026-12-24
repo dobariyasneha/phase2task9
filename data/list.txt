@@ -1,0 +1,1 @@
+A list in Python is an ordered, changeable collection. It is written with square brackets, for example [1, 2, 3].
