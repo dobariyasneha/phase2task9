@@ -1,1 +1,0 @@
-A tuple in Python is an ordered collection that cannot be changed. It is written with round brackets.
